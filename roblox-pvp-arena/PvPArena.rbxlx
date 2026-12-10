@@ -1,0 +1,3436 @@
+<roblox version="4">
+  <Item class="Workspace" referent="0">
+    <Properties>
+      <string name="Name">Workspace</string>
+    </Properties>
+    <Item class="Model" referent="1">
+      <Properties>
+        <string name="Name">Lobby</string>
+      </Properties>
+      <Item class="Part" referent="2">
+        <Properties>
+          <string name="Name">Floor</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">5939290</Color3uint8>
+          <token name="Material">1280</token>
+          <Vector3 name="size">
+            <X>80</X>
+            <Y>2</Y>
+            <Z>80</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="SpawnLocation" referent="3">
+        <Properties>
+          <string name="Name">LobbySpawn</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>1.5</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">4623615</Color3uint8>
+          <int name="Duration">0</int>
+          <token name="Material">288</token>
+          <bool name="Neutral">true</bool>
+          <Vector3 name="size">
+            <X>14</X>
+            <Y>1</Y>
+            <Z>14</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="4">
+        <Properties>
+          <string name="Name">Rail</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>3</Y>
+            <Z>40</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">15790325</Color3uint8>
+          <token name="Material">272</token>
+          <Vector3 name="size">
+            <X>80</X>
+            <Y>4</Y>
+            <Z>2</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="5">
+        <Properties>
+          <string name="Name">Rail</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>3</Y>
+            <Z>-40</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">15790325</Color3uint8>
+          <token name="Material">272</token>
+          <Vector3 name="size">
+            <X>80</X>
+            <Y>4</Y>
+            <Z>2</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="6">
+        <Properties>
+          <string name="Name">Rail</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>40</X>
+            <Y>3</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">15790325</Color3uint8>
+          <token name="Material">272</token>
+          <Vector3 name="size">
+            <X>2</X>
+            <Y>4</Y>
+            <Z>80</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="7">
+        <Properties>
+          <string name="Name">Rail</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-40</X>
+            <Y>3</Y>
+            <Z>0</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">15790325</Color3uint8>
+          <token name="Material">272</token>
+          <Vector3 name="size">
+            <X>2</X>
+            <Y>4</Y>
+            <Z>80</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="8">
+        <Properties>
+          <string name="Name">Board</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>12</Y>
+            <Z>-36</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">2961210</Color3uint8>
+          <token name="Material">272</token>
+          <Vector3 name="size">
+            <X>40</X>
+            <Y>14</Y>
+            <Z>1</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+        <Item class="SurfaceGui" referent="9">
+          <Properties>
+            <string name="Name">SurfaceGui</string>
+            <token name="Face">2</token>
+            <float name="PixelsPerStud">40</float>
+            <token name="SizingMode">1</token>
+          </Properties>
+          <Item class="TextLabel" referent="10">
+            <Properties>
+              <string name="Name">TextLabel</string>
+              <float name="BackgroundTransparency">1</float>
+              <Font name="FontFace">
+                <Family>
+                  <url>rbxasset://fonts/families/GothamSSm.json</url>
+                </Family>
+                <Weight>900</Weight>
+                <Style>Normal</Style>
+              </Font>
+              <UDim2 name="Size">
+                <XS>1</XS>
+                <XO>0</XO>
+                <YS>1</YS>
+                <YO>0</YO>
+              </UDim2>
+              <string name="Text">PvP АРЕНА</string>
+              <Color3 name="TextColor3">
+                <R>1</R>
+                <G>0.3529412</G>
+                <B>0.23529412</B>
+              </Color3>
+              <bool name="TextScaled">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+      </Item>
+      <Item class="Part" referent="11">
+        <Properties>
+          <string name="Name">Rules</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>3.5</Y>
+            <Z>-36</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">2961210</Color3uint8>
+          <token name="Material">272</token>
+          <Vector3 name="size">
+            <X>40</X>
+            <Y>3</Y>
+            <Z>1</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+        <Item class="SurfaceGui" referent="12">
+          <Properties>
+            <string name="Name">SurfaceGui</string>
+            <token name="Face">2</token>
+            <float name="PixelsPerStud">40</float>
+            <token name="SizingMode">1</token>
+          </Properties>
+          <Item class="TextLabel" referent="13">
+            <Properties>
+              <string name="Name">TextLabel</string>
+              <float name="BackgroundTransparency">1</float>
+              <Font name="FontFace">
+                <Family>
+                  <url>rbxasset://fonts/families/GothamSSm.json</url>
+                </Family>
+                <Weight>900</Weight>
+                <Style>Normal</Style>
+              </Font>
+              <UDim2 name="Size">
+                <XS>1</XS>
+                <XO>0</XO>
+                <YS>1</YS>
+                <YO>0</YO>
+              </UDim2>
+              <string name="Text">Раунд стартует автоматически. Набери больше всех убийств!</string>
+              <Color3 name="TextColor3">
+                <R>0.9411765</R>
+                <G>0.9411765</G>
+                <B>0.9607843</B>
+              </Color3>
+              <bool name="TextScaled">true</bool>
+            </Properties>
+          </Item>
+        </Item>
+      </Item>
+      <Item class="Part" referent="14">
+        <Properties>
+          <string name="Name">Pillar</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-30</X>
+            <Y>8</Y>
+            <Z>-30</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">15790325</Color3uint8>
+          <token name="Material">784</token>
+          <Vector3 name="size">
+            <X>3</X>
+            <Y>14</Y>
+            <Z>3</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="15">
+        <Properties>
+          <string name="Name">PillarLight</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-30</X>
+            <Y>15.5</Y>
+            <Z>-30</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">16734780</Color3uint8>
+          <token name="Material">288</token>
+          <Vector3 name="size">
+            <X>3.399994</X>
+            <Y>1</Y>
+            <Z>3.399994</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="16">
+        <Properties>
+          <string name="Name">Pillar</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-30</X>
+            <Y>8</Y>
+            <Z>30</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">15790325</Color3uint8>
+          <token name="Material">784</token>
+          <Vector3 name="size">
+            <X>3</X>
+            <Y>14</Y>
+            <Z>3</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="17">
+        <Properties>
+          <string name="Name">PillarLight</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-30</X>
+            <Y>15.5</Y>
+            <Z>30</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">16734780</Color3uint8>
+          <token name="Material">288</token>
+          <Vector3 name="size">
+            <X>3.399994</X>
+            <Y>1</Y>
+            <Z>3.399994</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="18">
+        <Properties>
+          <string name="Name">Pillar</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>30</X>
+            <Y>8</Y>
+            <Z>-30</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">15790325</Color3uint8>
+          <token name="Material">784</token>
+          <Vector3 name="size">
+            <X>3</X>
+            <Y>14</Y>
+            <Z>3</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="19">
+        <Properties>
+          <string name="Name">PillarLight</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>30</X>
+            <Y>15.5</Y>
+            <Z>-30</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">16734780</Color3uint8>
+          <token name="Material">288</token>
+          <Vector3 name="size">
+            <X>3.399994</X>
+            <Y>1</Y>
+            <Z>3.399994</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="20">
+        <Properties>
+          <string name="Name">Pillar</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>30</X>
+            <Y>8</Y>
+            <Z>30</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">15790325</Color3uint8>
+          <token name="Material">784</token>
+          <Vector3 name="size">
+            <X>3</X>
+            <Y>14</Y>
+            <Z>3</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="21">
+        <Properties>
+          <string name="Name">PillarLight</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>30</X>
+            <Y>15.5</Y>
+            <Z>30</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">16734780</Color3uint8>
+          <token name="Material">288</token>
+          <Vector3 name="size">
+            <X>3.399994</X>
+            <Y>1</Y>
+            <Z>3.399994</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+    </Item>
+    <Item class="Model" referent="22">
+      <Properties>
+        <string name="Name">Arena</string>
+      </Properties>
+      <Item class="Part" referent="23">
+        <Properties>
+          <string name="Name">Floor</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>0</Y>
+            <Z>300</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">13482380</Color3uint8>
+          <token name="Material">1296</token>
+          <Vector3 name="size">
+            <X>150</X>
+            <Y>2</Y>
+            <Z>150</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="24">
+        <Properties>
+          <string name="Name">Wall</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>12</Y>
+            <Z>376</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">7895170</Color3uint8>
+          <token name="Material">800</token>
+          <Vector3 name="size">
+            <X>154</X>
+            <Y>24</Y>
+            <Z>2</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="25">
+        <Properties>
+          <string name="Name">WallLight</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>24.5</Y>
+            <Z>376</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">16734780</Color3uint8>
+          <token name="Material">288</token>
+          <Vector3 name="size">
+            <X>154</X>
+            <Y>1</Y>
+            <Z>2.399994</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="26">
+        <Properties>
+          <string name="Name">Wall</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>12</Y>
+            <Z>224</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">7895170</Color3uint8>
+          <token name="Material">800</token>
+          <Vector3 name="size">
+            <X>154</X>
+            <Y>24</Y>
+            <Z>2</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="27">
+        <Properties>
+          <string name="Name">WallLight</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>24.5</Y>
+            <Z>224</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">16734780</Color3uint8>
+          <token name="Material">288</token>
+          <Vector3 name="size">
+            <X>154</X>
+            <Y>1</Y>
+            <Z>2.399994</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="28">
+        <Properties>
+          <string name="Name">Wall</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>76</X>
+            <Y>12</Y>
+            <Z>300</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">7895170</Color3uint8>
+          <token name="Material">800</token>
+          <Vector3 name="size">
+            <X>2</X>
+            <Y>24</Y>
+            <Z>154</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="29">
+        <Properties>
+          <string name="Name">WallLight</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>76</X>
+            <Y>24.5</Y>
+            <Z>300</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">16734780</Color3uint8>
+          <token name="Material">288</token>
+          <Vector3 name="size">
+            <X>2.399994</X>
+            <Y>1</Y>
+            <Z>154</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="30">
+        <Properties>
+          <string name="Name">Wall</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-76</X>
+            <Y>12</Y>
+            <Z>300</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">7895170</Color3uint8>
+          <token name="Material">800</token>
+          <Vector3 name="size">
+            <X>2</X>
+            <Y>24</Y>
+            <Z>154</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="31">
+        <Properties>
+          <string name="Name">WallLight</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-76</X>
+            <Y>24.5</Y>
+            <Z>300</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">16734780</Color3uint8>
+          <token name="Material">288</token>
+          <Vector3 name="size">
+            <X>2.399994</X>
+            <Y>1</Y>
+            <Z>154</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="32">
+        <Properties>
+          <string name="Name">CenterPlatform</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>5</Y>
+            <Z>300</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">2961210</Color3uint8>
+          <token name="Material">816</token>
+          <Vector3 name="size">
+            <X>24</X>
+            <Y>8</Y>
+            <Z>24</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="33">
+        <Properties>
+          <string name="Name">CenterTop</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>9.100006</Y>
+            <Z>300</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">16734780</Color3uint8>
+          <token name="Material">288</token>
+          <Vector3 name="size">
+            <X>18</X>
+            <Y>0.19999695</Y>
+            <Z>18</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="34">
+        <Properties>
+          <string name="Name">Ramp</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>21</X>
+            <Y>4.543091</Y>
+            <Z>299.79694</Z>
+            <R00>0</R00>
+            <R01>0</R01>
+            <R02>1</R02>
+            <R10>0.4061432</R10>
+            <R11>0.91381836</R11>
+            <R12>0</R12>
+            <R20>-0.91381836</R20>
+            <R21>0.4061432</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">7895170</Color3uint8>
+          <token name="Material">816</token>
+          <Vector3 name="size">
+            <X>8</X>
+            <Y>1</Y>
+            <Z>19.697723</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="35">
+        <Properties>
+          <string name="Name">Ramp</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-21</X>
+            <Y>4.543091</Y>
+            <Z>299.79694</Z>
+            <R00>0</R00>
+            <R01>0</R01>
+            <R02>-1</R02>
+            <R10>-0.4061432</R10>
+            <R11>0.91381836</R11>
+            <R12>0</R12>
+            <R20>0.91381836</R20>
+            <R21>0.4061432</R21>
+            <R22>0</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">7895170</Color3uint8>
+          <token name="Material">816</token>
+          <Vector3 name="size">
+            <X>8</X>
+            <Y>1</Y>
+            <Z>19.697723</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="36">
+        <Properties>
+          <string name="Name">Ramp</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>4.543091</Y>
+            <Z>320.79694</Z>
+            <R00>-1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0.91381836</R11>
+            <R12>0.4061432</R12>
+            <R20>0</R20>
+            <R21>0.4061432</R21>
+            <R22>-0.91381836</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">7895170</Color3uint8>
+          <token name="Material">816</token>
+          <Vector3 name="size">
+            <X>8</X>
+            <Y>1</Y>
+            <Z>19.697723</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="37">
+        <Properties>
+          <string name="Name">Ramp</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>4.543091</Y>
+            <Z>278.79694</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0.91381836</R11>
+            <R12>-0.4061432</R12>
+            <R20>0</R20>
+            <R21>0.4061432</R21>
+            <R22>0.91381836</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">7895170</Color3uint8>
+          <token name="Material">816</token>
+          <Vector3 name="size">
+            <X>8</X>
+            <Y>1</Y>
+            <Z>19.697723</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="38">
+        <Properties>
+          <string name="Name">Tower</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-45</X>
+            <Y>7</Y>
+            <Z>255</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">7895170</Color3uint8>
+          <token name="Material">848</token>
+          <Vector3 name="size">
+            <X>10</X>
+            <Y>12</Y>
+            <Z>10</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="39">
+        <Properties>
+          <string name="Name">TowerTop</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-45</X>
+            <Y>13.5</Y>
+            <Z>255</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">2961210</Color3uint8>
+          <token name="Material">816</token>
+          <Vector3 name="size">
+            <X>12</X>
+            <Y>1</Y>
+            <Z>12</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="40">
+        <Properties>
+          <string name="Name">TowerRamp</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-45</X>
+            <Y>7.08078</Y>
+            <Z>269.7275</Z>
+            <R00>-1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0.83843994</R11>
+            <R12>0.5449829</R12>
+            <R20>0</R20>
+            <R21>0.5449829</R21>
+            <R22>-0.83843994</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>5</X>
+            <Y>1</Y>
+            <Z>23.85373</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="41">
+        <Properties>
+          <string name="Name">Tower</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-45</X>
+            <Y>7</Y>
+            <Z>345</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">7895170</Color3uint8>
+          <token name="Material">848</token>
+          <Vector3 name="size">
+            <X>10</X>
+            <Y>12</Y>
+            <Z>10</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="42">
+        <Properties>
+          <string name="Name">TowerTop</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-45</X>
+            <Y>13.5</Y>
+            <Z>345</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">2961210</Color3uint8>
+          <token name="Material">816</token>
+          <Vector3 name="size">
+            <X>12</X>
+            <Y>1</Y>
+            <Z>12</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="43">
+        <Properties>
+          <string name="Name">TowerRamp</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-45</X>
+            <Y>7.08078</Y>
+            <Z>329.7275</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0.83843994</R11>
+            <R12>-0.5449829</R12>
+            <R20>0</R20>
+            <R21>0.5449829</R21>
+            <R22>0.83843994</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>5</X>
+            <Y>1</Y>
+            <Z>23.85373</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="44">
+        <Properties>
+          <string name="Name">Tower</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>45</X>
+            <Y>7</Y>
+            <Z>255</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">7895170</Color3uint8>
+          <token name="Material">848</token>
+          <Vector3 name="size">
+            <X>10</X>
+            <Y>12</Y>
+            <Z>10</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="45">
+        <Properties>
+          <string name="Name">TowerTop</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>45</X>
+            <Y>13.5</Y>
+            <Z>255</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">2961210</Color3uint8>
+          <token name="Material">816</token>
+          <Vector3 name="size">
+            <X>12</X>
+            <Y>1</Y>
+            <Z>12</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="46">
+        <Properties>
+          <string name="Name">TowerRamp</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>45</X>
+            <Y>7.08078</Y>
+            <Z>269.7275</Z>
+            <R00>-1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0.83843994</R11>
+            <R12>0.5449829</R12>
+            <R20>0</R20>
+            <R21>0.5449829</R21>
+            <R22>-0.83843994</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>5</X>
+            <Y>1</Y>
+            <Z>23.85373</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="47">
+        <Properties>
+          <string name="Name">Tower</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>45</X>
+            <Y>7</Y>
+            <Z>345</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">7895170</Color3uint8>
+          <token name="Material">848</token>
+          <Vector3 name="size">
+            <X>10</X>
+            <Y>12</Y>
+            <Z>10</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="48">
+        <Properties>
+          <string name="Name">TowerTop</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>45</X>
+            <Y>13.5</Y>
+            <Z>345</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">2961210</Color3uint8>
+          <token name="Material">816</token>
+          <Vector3 name="size">
+            <X>12</X>
+            <Y>1</Y>
+            <Z>12</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="49">
+        <Properties>
+          <string name="Name">TowerRamp</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>45</X>
+            <Y>7.08078</Y>
+            <Z>329.7275</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>0.83843994</R11>
+            <R12>-0.5449829</R12>
+            <R20>0</R20>
+            <R21>0.5449829</R21>
+            <R22>0.83843994</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>5</X>
+            <Y>1</Y>
+            <Z>23.85373</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="50">
+        <Properties>
+          <string name="Name">Crate</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-20</X>
+            <Y>3</Y>
+            <Z>270</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>4</X>
+            <Y>4</Y>
+            <Z>4</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="51">
+        <Properties>
+          <string name="Name">Crate</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>22</X>
+            <Y>3</Y>
+            <Z>272</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>4</X>
+            <Y>4</Y>
+            <Z>4</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="52">
+        <Properties>
+          <string name="Name">Crate</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-30</X>
+            <Y>4</Y>
+            <Z>318</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>6</X>
+            <Y>6</Y>
+            <Z>6</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="53">
+        <Properties>
+          <string name="Name">Crate</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>28</X>
+            <Y>3</Y>
+            <Z>324</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>4</X>
+            <Y>4</Y>
+            <Z>4</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="54">
+        <Properties>
+          <string name="Name">Crate</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>3</Y>
+            <Z>245</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>4</X>
+            <Y>4</Y>
+            <Z>4</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="55">
+        <Properties>
+          <string name="Name">Crate</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>0</X>
+            <Y>4</Y>
+            <Z>355</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>6</X>
+            <Y>6</Y>
+            <Z>6</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="56">
+        <Properties>
+          <string name="Name">Crate</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-55</X>
+            <Y>3</Y>
+            <Z>300</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>4</X>
+            <Y>4</Y>
+            <Z>4</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="57">
+        <Properties>
+          <string name="Name">Crate</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>55</X>
+            <Y>3</Y>
+            <Z>300</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>4</X>
+            <Y>4</Y>
+            <Z>4</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="58">
+        <Properties>
+          <string name="Name">Crate</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-12</X>
+            <Y>4</Y>
+            <Z>334</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>6</X>
+            <Y>6</Y>
+            <Z>6</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="59">
+        <Properties>
+          <string name="Name">Crate</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>14</X>
+            <Y>3</Y>
+            <Z>260</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>4</X>
+            <Y>4</Y>
+            <Z>4</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="60">
+        <Properties>
+          <string name="Name">Crate</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-40</X>
+            <Y>3</Y>
+            <Z>286</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>4</X>
+            <Y>4</Y>
+            <Z>4</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="61">
+        <Properties>
+          <string name="Name">Crate</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>40</X>
+            <Y>4</Y>
+            <Z>312</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">9857345</Color3uint8>
+          <token name="Material">528</token>
+          <Vector3 name="size">
+            <X>6</X>
+            <Y>6</Y>
+            <Z>6</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="62">
+        <Properties>
+          <string name="Name">CoverWall</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-25</X>
+            <Y>3</Y>
+            <Z>290</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">15790325</Color3uint8>
+          <token name="Material">816</token>
+          <Vector3 name="size">
+            <X>2</X>
+            <Y>4</Y>
+            <Z>14</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="63">
+        <Properties>
+          <string name="Name">CoverWall</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>25</X>
+            <Y>3</Y>
+            <Z>310</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">15790325</Color3uint8>
+          <token name="Material">816</token>
+          <Vector3 name="size">
+            <X>2</X>
+            <Y>4</Y>
+            <Z>14</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="64">
+        <Properties>
+          <string name="Name">CoverWall</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>10</X>
+            <Y>3</Y>
+            <Z>275</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">15790325</Color3uint8>
+          <token name="Material">816</token>
+          <Vector3 name="size">
+            <X>14</X>
+            <Y>4</Y>
+            <Z>2</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Part" referent="65">
+        <Properties>
+          <string name="Name">CoverWall</string>
+          <bool name="Anchored">true</bool>
+          <token name="BottomSurface">0</token>
+          <CoordinateFrame name="CFrame">
+            <X>-10</X>
+            <Y>3</Y>
+            <Z>325</Z>
+            <R00>1</R00>
+            <R01>0</R01>
+            <R02>0</R02>
+            <R10>0</R10>
+            <R11>1</R11>
+            <R12>0</R12>
+            <R20>0</R20>
+            <R21>0</R21>
+            <R22>1</R22>
+          </CoordinateFrame>
+          <Color3uint8 name="Color3uint8">15790325</Color3uint8>
+          <token name="Material">816</token>
+          <Vector3 name="size">
+            <X>14</X>
+            <Y>4</Y>
+            <Z>2</Z>
+          </Vector3>
+          <token name="TopSurface">0</token>
+        </Properties>
+      </Item>
+      <Item class="Folder" referent="66">
+        <Properties>
+          <string name="Name">HealPads</string>
+        </Properties>
+        <Item class="Part" referent="67">
+          <Properties>
+            <string name="Name">HealPad</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>-60</X>
+              <Y>1.199997</Y>
+              <Z>275</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <Color3uint8 name="Color3uint8">3997560</Color3uint8>
+            <token name="Material">288</token>
+            <Vector3 name="size">
+              <X>6</X>
+              <Y>0.3999939</Y>
+              <Z>6</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="68">
+          <Properties>
+            <string name="Name">HealPad</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>60</X>
+              <Y>1.199997</Y>
+              <Z>325</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <Color3uint8 name="Color3uint8">3997560</Color3uint8>
+            <token name="Material">288</token>
+            <Vector3 name="size">
+              <X>6</X>
+              <Y>0.3999939</Y>
+              <Z>6</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="69">
+          <Properties>
+            <string name="Name">HealPad</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>-25</X>
+              <Y>1.199997</Y>
+              <Z>360</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <Color3uint8 name="Color3uint8">3997560</Color3uint8>
+            <token name="Material">288</token>
+            <Vector3 name="size">
+              <X>6</X>
+              <Y>0.3999939</Y>
+              <Z>6</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="70">
+          <Properties>
+            <string name="Name">HealPad</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>25</X>
+              <Y>1.199997</Y>
+              <Z>240</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <Color3uint8 name="Color3uint8">3997560</Color3uint8>
+            <token name="Material">288</token>
+            <Vector3 name="size">
+              <X>6</X>
+              <Y>0.3999939</Y>
+              <Z>6</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+          </Properties>
+        </Item>
+      </Item>
+      <Item class="Folder" referent="71">
+        <Properties>
+          <string name="Name">Spawns</string>
+        </Properties>
+        <Item class="Part" referent="72">
+          <Properties>
+            <string name="Name">Spawn1</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>-65</X>
+              <Y>1.5</Y>
+              <Z>235</Z>
+              <R00>0.70710754</R00>
+              <R01>0</R01>
+              <R02>-0.70710754</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0.70710754</R20>
+              <R21>0</R21>
+              <R22>0.70710754</R22>
+            </CoordinateFrame>
+            <bool name="CanCollide">false</bool>
+            <bool name="CanQuery">false</bool>
+            <bool name="CanTouch">false</bool>
+            <Vector3 name="size">
+              <X>4</X>
+              <Y>1</Y>
+              <Z>4</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+            <float name="Transparency">1</float>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="73">
+          <Properties>
+            <string name="Name">Spawn2</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>0</X>
+              <Y>1.5</Y>
+              <Z>234</Z>
+              <R00>1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>1</R22>
+            </CoordinateFrame>
+            <bool name="CanCollide">false</bool>
+            <bool name="CanQuery">false</bool>
+            <bool name="CanTouch">false</bool>
+            <Vector3 name="size">
+              <X>4</X>
+              <Y>1</Y>
+              <Z>4</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+            <float name="Transparency">1</float>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="74">
+          <Properties>
+            <string name="Name">Spawn3</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>65</X>
+              <Y>1.5</Y>
+              <Z>235</Z>
+              <R00>0.70710754</R00>
+              <R01>0</R01>
+              <R02>0.70710754</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0.70710754</R20>
+              <R21>0</R21>
+              <R22>0.70710754</R22>
+            </CoordinateFrame>
+            <bool name="CanCollide">false</bool>
+            <bool name="CanQuery">false</bool>
+            <bool name="CanTouch">false</bool>
+            <Vector3 name="size">
+              <X>4</X>
+              <Y>1</Y>
+              <Z>4</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+            <float name="Transparency">1</float>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="75">
+          <Properties>
+            <string name="Name">Spawn4</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>-66</X>
+              <Y>1.5</Y>
+              <Z>300</Z>
+              <R00>0</R00>
+              <R01>0</R01>
+              <R02>-1</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>1</R20>
+              <R21>0</R21>
+              <R22>0</R22>
+            </CoordinateFrame>
+            <bool name="CanCollide">false</bool>
+            <bool name="CanQuery">false</bool>
+            <bool name="CanTouch">false</bool>
+            <Vector3 name="size">
+              <X>4</X>
+              <Y>1</Y>
+              <Z>4</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+            <float name="Transparency">1</float>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="76">
+          <Properties>
+            <string name="Name">Spawn5</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>66</X>
+              <Y>1.5</Y>
+              <Z>300</Z>
+              <R00>0</R00>
+              <R01>0</R01>
+              <R02>1</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-1</R20>
+              <R21>0</R21>
+              <R22>0</R22>
+            </CoordinateFrame>
+            <bool name="CanCollide">false</bool>
+            <bool name="CanQuery">false</bool>
+            <bool name="CanTouch">false</bool>
+            <Vector3 name="size">
+              <X>4</X>
+              <Y>1</Y>
+              <Z>4</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+            <float name="Transparency">1</float>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="77">
+          <Properties>
+            <string name="Name">Spawn6</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>-65</X>
+              <Y>1.5</Y>
+              <Z>365</Z>
+              <R00>-0.70710754</R00>
+              <R01>0</R01>
+              <R02>-0.70710754</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0.70710754</R20>
+              <R21>0</R21>
+              <R22>-0.70710754</R22>
+            </CoordinateFrame>
+            <bool name="CanCollide">false</bool>
+            <bool name="CanQuery">false</bool>
+            <bool name="CanTouch">false</bool>
+            <Vector3 name="size">
+              <X>4</X>
+              <Y>1</Y>
+              <Z>4</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+            <float name="Transparency">1</float>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="78">
+          <Properties>
+            <string name="Name">Spawn7</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>0</X>
+              <Y>1.5</Y>
+              <Z>366</Z>
+              <R00>-1</R00>
+              <R01>0</R01>
+              <R02>0</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0</R20>
+              <R21>0</R21>
+              <R22>-1</R22>
+            </CoordinateFrame>
+            <bool name="CanCollide">false</bool>
+            <bool name="CanQuery">false</bool>
+            <bool name="CanTouch">false</bool>
+            <Vector3 name="size">
+              <X>4</X>
+              <Y>1</Y>
+              <Z>4</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+            <float name="Transparency">1</float>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="79">
+          <Properties>
+            <string name="Name">Spawn8</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>65</X>
+              <Y>1.5</Y>
+              <Z>365</Z>
+              <R00>-0.70710754</R00>
+              <R01>0</R01>
+              <R02>0.70710754</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0.70710754</R20>
+              <R21>0</R21>
+              <R22>-0.70710754</R22>
+            </CoordinateFrame>
+            <bool name="CanCollide">false</bool>
+            <bool name="CanQuery">false</bool>
+            <bool name="CanTouch">false</bool>
+            <Vector3 name="size">
+              <X>4</X>
+              <Y>1</Y>
+              <Z>4</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+            <float name="Transparency">1</float>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="80">
+          <Properties>
+            <string name="Name">Spawn9</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>-35</X>
+              <Y>1.5</Y>
+              <Z>250</Z>
+              <R00>0.8192291</R00>
+              <R01>0</R01>
+              <R02>-0.5734558</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0.5734558</R20>
+              <R21>0</R21>
+              <R22>0.8192291</R22>
+            </CoordinateFrame>
+            <bool name="CanCollide">false</bool>
+            <bool name="CanQuery">false</bool>
+            <bool name="CanTouch">false</bool>
+            <Vector3 name="size">
+              <X>4</X>
+              <Y>1</Y>
+              <Z>4</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+            <float name="Transparency">1</float>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="81">
+          <Properties>
+            <string name="Name">Spawn10</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>35</X>
+              <Y>1.5</Y>
+              <Z>350</Z>
+              <R00>-0.8192291</R00>
+              <R01>0</R01>
+              <R02>0.5734558</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0.5734558</R20>
+              <R21>0</R21>
+              <R22>-0.8192291</R22>
+            </CoordinateFrame>
+            <bool name="CanCollide">false</bool>
+            <bool name="CanQuery">false</bool>
+            <bool name="CanTouch">false</bool>
+            <Vector3 name="size">
+              <X>4</X>
+              <Y>1</Y>
+              <Z>4</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+            <float name="Transparency">1</float>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="82">
+          <Properties>
+            <string name="Name">Spawn11</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>-50</X>
+              <Y>1.5</Y>
+              <Z>335</Z>
+              <R00>-0.5734558</R00>
+              <R01>0</R01>
+              <R02>-0.8192291</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>0.8192291</R20>
+              <R21>0</R21>
+              <R22>-0.5734558</R22>
+            </CoordinateFrame>
+            <bool name="CanCollide">false</bool>
+            <bool name="CanQuery">false</bool>
+            <bool name="CanTouch">false</bool>
+            <Vector3 name="size">
+              <X>4</X>
+              <Y>1</Y>
+              <Z>4</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+            <float name="Transparency">1</float>
+          </Properties>
+        </Item>
+        <Item class="Part" referent="83">
+          <Properties>
+            <string name="Name">Spawn12</string>
+            <bool name="Anchored">true</bool>
+            <token name="BottomSurface">0</token>
+            <CoordinateFrame name="CFrame">
+              <X>50</X>
+              <Y>1.5</Y>
+              <Z>265</Z>
+              <R00>0.5734558</R00>
+              <R01>0</R01>
+              <R02>0.8192291</R02>
+              <R10>0</R10>
+              <R11>1</R11>
+              <R12>0</R12>
+              <R20>-0.8192291</R20>
+              <R21>0</R21>
+              <R22>0.5734558</R22>
+            </CoordinateFrame>
+            <bool name="CanCollide">false</bool>
+            <bool name="CanQuery">false</bool>
+            <bool name="CanTouch">false</bool>
+            <Vector3 name="size">
+              <X>4</X>
+              <Y>1</Y>
+              <Z>4</Z>
+            </Vector3>
+            <token name="TopSurface">0</token>
+            <float name="Transparency">1</float>
+          </Properties>
+        </Item>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="ReplicatedStorage" referent="84">
+    <Properties>
+      <string name="Name">ReplicatedStorage</string>
+    </Properties>
+    <Item class="ModuleScript" referent="85">
+      <Properties>
+        <string name="Name">Config</string>
+        <string name="Source"><![CDATA[-- Config: все настройки игры в одном месте.
+-- Меняй числа здесь, чтобы настроить баланс.
+
+local Config = {
+	-- Раунды
+	INTERMISSION_TIME = 20, -- секунд ожидания в лобби перед раундом
+	ROUND_TIME = 180, -- длительность раунда в секундах
+	KILLS_TO_WIN = 15, -- сколько убийств нужно для досрочной победы
+	MIN_PLAYERS = 2, -- минимум игроков для старта раунда
+	STUDIO_MIN_PLAYERS = 1, -- в Roblox Studio можно тестировать одному
+	POST_ROUND_TIME = 6, -- пауза после раунда
+
+	-- Возрождение
+	RESPAWN_TIME = 3, -- секунд до возрождения
+	SPAWN_PROTECTION = 3, -- секунд защитного поля после появления на арене
+
+	-- Меч
+	SWORD_DAMAGE = 30,
+	SWORD_RANGE = 7, -- дальность удара (в стадах)
+	SWORD_COOLDOWN = 0.6,
+
+	-- Бластер
+	BLASTER_DAMAGE = 18,
+	BLASTER_RANGE = 250,
+	BLASTER_COOLDOWN = 0.35,
+
+	-- Аптечки на арене
+	HEAL_PAD_AMOUNT = 40,
+	HEAL_PAD_COOLDOWN = 15,
+
+	-- Награды
+	COINS_PER_KILL = 5,
+	COINS_PER_WIN = 50,
+
+	-- Сохранение (DataStore)
+	DATASTORE_NAME = "PvPArena_PlayerData_v1",
+}
+
+return Config
+]]></string>
+      </Properties>
+    </Item>
+    <Item class="Folder" referent="86">
+      <Properties>
+        <string name="Name">Remotes</string>
+      </Properties>
+      <Item class="RemoteEvent" referent="87">
+        <Properties>
+          <string name="Name">BlasterFire</string>
+        </Properties>
+      </Item>
+      <Item class="RemoteEvent" referent="88">
+        <Properties>
+          <string name="Name">KillFeed</string>
+        </Properties>
+      </Item>
+      <Item class="RemoteEvent" referent="89">
+        <Properties>
+          <string name="Name">Announce</string>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="ServerScriptService" referent="90">
+    <Properties>
+      <string name="Name">ServerScriptService</string>
+    </Properties>
+    <Item class="ModuleScript" referent="91">
+      <Properties>
+        <string name="Name">Combat</string>
+        <string name="Source"><![CDATA[-- Combat (ModuleScript): общая логика урона.
+-- Урон можно нанести только другому игроку, и только если оба участвуют в раунде.
+
+local Players = game:GetService("Players")
+local Debris = game:GetService("Debris")
+
+local Combat = {}
+
+-- Находит Humanoid по любой части персонажа (в том числе по аксессуарам).
+function Combat.findHumanoid(part: Instance?): Humanoid?
+	local current = part
+	while current and current ~= workspace do
+		local humanoid = current:FindFirstChildOfClass("Humanoid")
+		if humanoid then
+			return humanoid
+		end
+		current = current.Parent
+	end
+	return nil
+end
+
+function Combat.canDamage(attacker: Player, humanoid: Humanoid?): boolean
+	if not humanoid or humanoid.Health <= 0 then
+		return false
+	end
+	local victimCharacter = humanoid.Parent
+	local victim = victimCharacter and Players:GetPlayerFromCharacter(victimCharacter)
+	if not victim or victim == attacker then
+		return false
+	end
+	if not attacker:GetAttribute("InRound") or not victim:GetAttribute("InRound") then
+		return false
+	end
+	return true
+end
+
+-- Наносит урон и помечает, кто ударил (для подсчёта убийств).
+function Combat.damage(attacker: Player, humanoid: Humanoid?, amount: number): boolean
+	if not Combat.canDamage(attacker, humanoid) then
+		return false
+	end
+	local h = humanoid :: Humanoid
+
+	local oldTag = h:FindFirstChild("creator")
+	if oldTag then
+		oldTag:Destroy()
+	end
+	local tag = Instance.new("ObjectValue")
+	tag.Name = "creator"
+	tag.Value = attacker
+	tag.Parent = h
+	Debris:AddItem(tag, 5)
+
+	-- TakeDamage не наносит урон, если на персонаже защитное поле (ForceField).
+	h:TakeDamage(amount)
+	return true
+end
+
+return Combat
+]]></string>
+      </Properties>
+    </Item>
+    <Item class="Script" referent="92">
+      <Properties>
+        <string name="Name">PlayerData</string>
+        <string name="Source"><![CDATA[-- PlayerData: таблица лидеров (leaderstats) и сохранение монет и побед.
+-- Чтобы сохранение работало в Studio: Game Settings → Security →
+-- Enable Studio Access to API Services. На опубликованном сервере работает сразу.
+
+local Players = game:GetService("Players")
+local DataStoreService = game:GetService("DataStoreService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local Config = require(ReplicatedStorage:WaitForChild("Config"))
+
+local store = nil
+do
+	local ok, result = pcall(function()
+		return DataStoreService:GetDataStore(Config.DATASTORE_NAME)
+	end)
+	if ok then
+		store = result
+	else
+		warn("[PlayerData] DataStore недоступен, прогресс не будет сохраняться:", result)
+	end
+end
+
+local loaded: { [Player]: boolean } = {}
+
+local function keyFor(player: Player): string
+	return "player_" .. player.UserId
+end
+
+local function makeValue(className: string, name: string, parent: Instance)
+	local value = Instance.new(className)
+	value.Name = name
+	value.Parent = parent
+	return value
+end
+
+local function onPlayerAdded(player: Player)
+	local leaderstats = Instance.new("Folder")
+	leaderstats.Name = "leaderstats"
+
+	makeValue("IntValue", "Убийства", leaderstats)
+	local coins = makeValue("IntValue", "Монеты", leaderstats)
+	local wins = makeValue("IntValue", "Победы", leaderstats)
+
+	leaderstats.Parent = player
+
+	if store then
+		local ok, data = pcall(function()
+			return store:GetAsync(keyFor(player))
+		end)
+		if ok then
+			if type(data) == "table" then
+				coins.Value = tonumber(data.Coins) or 0
+				wins.Value = tonumber(data.Wins) or 0
+			end
+			loaded[player] = true
+		else
+			warn("[PlayerData] Не удалось загрузить данные", player.Name, data)
+		end
+	end
+end
+
+local function save(player: Player)
+	-- Не сохраняем, если загрузка не удалась: иначе можно затереть прогресс нулями.
+	if not store or not loaded[player] then
+		return
+	end
+	local leaderstats = player:FindFirstChild("leaderstats")
+	if not leaderstats then
+		return
+	end
+	local data = {
+		Coins = leaderstats["Монеты"].Value,
+		Wins = leaderstats["Победы"].Value,
+	}
+	local ok, err = pcall(function()
+		store:SetAsync(keyFor(player), data)
+	end)
+	if not ok then
+		warn("[PlayerData] Не удалось сохранить", player.Name, err)
+	end
+end
+
+Players.PlayerAdded:Connect(onPlayerAdded)
+for _, player in Players:GetPlayers() do
+	task.spawn(onPlayerAdded, player)
+end
+
+Players.PlayerRemoving:Connect(function(player)
+	save(player)
+	loaded[player] = nil
+end)
+
+game:BindToClose(function()
+	for _, player in Players:GetPlayers() do
+		task.spawn(save, player)
+	end
+	task.wait(2)
+end)
+
+-- Автосохранение раз в 2 минуты.
+task.spawn(function()
+	while true do
+		task.wait(120)
+		for _, player in Players:GetPlayers() do
+			task.spawn(save, player)
+		end
+	end
+end)
+]]></string>
+      </Properties>
+    </Item>
+    <Item class="Script" referent="93">
+      <Properties>
+        <string name="Name">Weapons</string>
+        <string name="Source"><![CDATA[-- Weapons: создаёт оружие (меч и бластер) и проверяет попадания на сервере.
+-- Клиент только сообщает, куда целится; урон всегда считает сервер.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local ServerStorage = game:GetService("ServerStorage")
+local ServerScriptService = game:GetService("ServerScriptService")
+local Debris = game:GetService("Debris")
+
+local Config = require(ReplicatedStorage:WaitForChild("Config"))
+local Combat = require(ServerScriptService:WaitForChild("Combat"))
+local Remotes = ReplicatedStorage:WaitForChild("Remotes")
+local BlasterFire = Remotes:WaitForChild("BlasterFire") :: RemoteEvent
+
+-- Шаблоны оружия хранятся в ServerStorage/WeaponTemplates.
+local templates = Instance.new("Folder")
+templates.Name = "WeaponTemplates"
+templates.Parent = ServerStorage
+
+local function makeHandle(size: Vector3, color: Color3, material: Enum.Material): Part
+	local handle = Instance.new("Part")
+	handle.Name = "Handle"
+	handle.Size = size
+	handle.Color = color
+	handle.Material = material
+	handle.CanCollide = false
+	handle.Massless = true
+	handle.TopSurface = Enum.SurfaceType.Smooth
+	handle.BottomSurface = Enum.SurfaceType.Smooth
+	return handle
+end
+
+------------------------------------------------------------------------
+-- Меч
+------------------------------------------------------------------------
+local swordTemplate = Instance.new("Tool")
+swordTemplate.Name = "Меч"
+swordTemplate.ToolTip = "Ближний бой: " .. Config.SWORD_DAMAGE .. " урона"
+swordTemplate.CanBeDropped = false
+swordTemplate:SetAttribute("Weapon", "Sword")
+swordTemplate.GripPos = Vector3.new(0, 0, -1.5)
+swordTemplate.GripForward = Vector3.new(-1, 0, 0)
+swordTemplate.GripRight = Vector3.new(0, 1, 0)
+swordTemplate.GripUp = Vector3.new(0, 0, 1)
+do
+	local blade = makeHandle(Vector3.new(0.3, 0.8, 4.5), Color3.fromRGB(200, 230, 255), Enum.Material.Neon)
+	blade.Parent = swordTemplate
+end
+swordTemplate.Parent = templates
+
+------------------------------------------------------------------------
+-- Бластер
+------------------------------------------------------------------------
+local blasterTemplate = Instance.new("Tool")
+blasterTemplate.Name = "Бластер"
+blasterTemplate.ToolTip = "Дальний бой: " .. Config.BLASTER_DAMAGE .. " урона"
+blasterTemplate.CanBeDropped = false
+blasterTemplate:SetAttribute("Weapon", "Blaster")
+blasterTemplate.GripPos = Vector3.new(0, -0.2, 0.4)
+do
+	local body = makeHandle(Vector3.new(0.5, 0.9, 2.2), Color3.fromRGB(40, 40, 50), Enum.Material.Metal)
+	body.Parent = blasterTemplate
+
+	local muzzle = Instance.new("Attachment")
+	muzzle.Name = "Muzzle"
+	muzzle.Position = Vector3.new(0, 0.2, -1.15)
+	muzzle.Parent = body
+
+	local glow = Instance.new("Part")
+	glow.Name = "Glow"
+	glow.Size = Vector3.new(0.52, 0.2, 1.4)
+	glow.Color = Color3.fromRGB(255, 80, 60)
+	glow.Material = Enum.Material.Neon
+	glow.CanCollide = false
+	glow.Massless = true
+	glow.CFrame = body.CFrame * CFrame.new(0, 0.3, -0.2)
+	glow.Parent = blasterTemplate
+
+	local weld = Instance.new("WeldConstraint")
+	weld.Part0 = body
+	weld.Part1 = glow
+	weld.Parent = body
+end
+blasterTemplate.Parent = templates
+
+------------------------------------------------------------------------
+-- Логика меча
+------------------------------------------------------------------------
+local function setupSword(tool: Tool)
+	local lastSwing = 0
+	local baseGrip = tool.Grip
+
+	tool.Activated:Connect(function()
+		local character = tool.Parent
+		local player = character and Players:GetPlayerFromCharacter(character)
+		if not player then
+			return
+		end
+		local now = os.clock()
+		if now - lastSwing < Config.SWORD_COOLDOWN then
+			return
+		end
+		lastSwing = now
+
+		local root = character:FindFirstChild("HumanoidRootPart") :: BasePart?
+		if not root then
+			return
+		end
+
+		-- Простая анимация взмаха через изменение хвата.
+		tool.Grip = baseGrip * CFrame.Angles(0, 0, math.rad(-80))
+		task.delay(0.2, function()
+			if tool.Parent then
+				tool.Grip = baseGrip
+			end
+		end)
+
+		-- Зона удара перед игроком.
+		local params = OverlapParams.new()
+		params.FilterType = Enum.RaycastFilterType.Exclude
+		params.FilterDescendantsInstances = { character }
+		local boxCFrame = root.CFrame * CFrame.new(0, 0, -Config.SWORD_RANGE / 2)
+		local parts = workspace:GetPartBoundsInBox(boxCFrame, Vector3.new(6, 6, Config.SWORD_RANGE), params)
+
+		local hit: { [Humanoid]: boolean } = {}
+		for _, part in parts do
+			local humanoid = Combat.findHumanoid(part)
+			if humanoid and not hit[humanoid] then
+				hit[humanoid] = true
+				Combat.damage(player, humanoid, Config.SWORD_DAMAGE)
+			end
+		end
+	end)
+end
+
+------------------------------------------------------------------------
+-- Логика бластера
+------------------------------------------------------------------------
+local lastShot: { [Player]: number } = {}
+
+local function drawBeam(from: Vector3, to: Vector3)
+	local distance = (to - from).Magnitude
+	if distance < 0.1 then
+		return
+	end
+	local beam = Instance.new("Part")
+	beam.Name = "BlasterBeam"
+	beam.Anchored = true
+	beam.CanCollide = false
+	beam.CanQuery = false
+	beam.CanTouch = false
+	beam.CastShadow = false
+	beam.Material = Enum.Material.Neon
+	beam.Color = Color3.fromRGB(255, 90, 60)
+	beam.Size = Vector3.new(0.15, 0.15, distance)
+	beam.CFrame = CFrame.lookAt(from, to) * CFrame.new(0, 0, -distance / 2)
+	beam.Parent = workspace
+	Debris:AddItem(beam, 0.08)
+end
+
+BlasterFire.OnServerEvent:Connect(function(player: Player, target: any)
+	if typeof(target) ~= "Vector3" then
+		return
+	end
+	local character = player.Character
+	if not character then
+		return
+	end
+	local tool = character:FindFirstChildOfClass("Tool")
+	if not tool or tool:GetAttribute("Weapon") ~= "Blaster" then
+		return
+	end
+	local humanoid = character:FindFirstChildOfClass("Humanoid")
+	if not humanoid or humanoid.Health <= 0 then
+		return
+	end
+
+	local now = os.clock()
+	if now - (lastShot[player] or 0) < Config.BLASTER_COOLDOWN * 0.9 then
+		return
+	end
+	lastShot[player] = now
+
+	local handle = tool:FindFirstChild("Handle") :: BasePart?
+	local muzzle = handle and handle:FindFirstChild("Muzzle") :: Attachment?
+	local head = character:FindFirstChild("Head") :: BasePart?
+	if not head then
+		return
+	end
+
+	-- Луч считается от головы (нельзя стрелять сквозь стены),
+	-- а рисуется от дула бластера.
+	local origin = head.Position
+	local direction = target - origin
+	if direction.Magnitude < 0.1 then
+		return
+	end
+	direction = direction.Unit * Config.BLASTER_RANGE
+
+	local params = RaycastParams.new()
+	params.FilterType = Enum.RaycastFilterType.Exclude
+	params.FilterDescendantsInstances = { character }
+	local result = workspace:Raycast(origin, direction, params)
+
+	local hitPosition = if result then result.Position else origin + direction
+	local beamStart = if muzzle then muzzle.WorldPosition else origin
+	drawBeam(beamStart, hitPosition)
+
+	if result then
+		local victim = Combat.findHumanoid(result.Instance)
+		if victim then
+			Combat.damage(player, victim, Config.BLASTER_DAMAGE)
+		end
+	end
+end)
+
+Players.PlayerRemoving:Connect(function(player)
+	lastShot[player] = nil
+end)
+
+------------------------------------------------------------------------
+-- Выдача оружия (вызывается из RoundManager через BindableEvent)
+------------------------------------------------------------------------
+local function removeWeapons(player: Player)
+	local containers = { player:FindFirstChildOfClass("Backpack"), player.Character }
+	for _, container in containers do
+		if container then
+			for _, item in container:GetChildren() do
+				if item:IsA("Tool") then
+					item:Destroy()
+				end
+			end
+		end
+	end
+end
+
+local function giveWeapons(player: Player)
+	removeWeapons(player)
+	local backpack = player:FindFirstChildOfClass("Backpack")
+	if not backpack then
+		return
+	end
+	local sword = swordTemplate:Clone()
+	setupSword(sword)
+	sword.Parent = backpack
+
+	local blaster = blasterTemplate:Clone()
+	blaster.Parent = backpack
+end
+
+local weaponControl = Instance.new("BindableEvent")
+weaponControl.Name = "WeaponControl"
+weaponControl.Event:Connect(function(action: string, player: Player)
+	if action == "give" then
+		giveWeapons(player)
+	elseif action == "remove" then
+		removeWeapons(player)
+	end
+end)
+weaponControl.Parent = ServerStorage
+]]></string>
+      </Properties>
+    </Item>
+    <Item class="Script" referent="94">
+      <Properties>
+        <string name="Name">RoundManager</string>
+        <string name="Source"><![CDATA[-- RoundManager: цикл игры.
+-- Лобби → отсчёт → бой на арене (все против всех) → победитель → снова лобби.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local ServerStorage = game:GetService("ServerStorage")
+local RunService = game:GetService("RunService")
+local Debris = game:GetService("Debris")
+
+local Config = require(ReplicatedStorage:WaitForChild("Config"))
+local Remotes = ReplicatedStorage:WaitForChild("Remotes")
+local KillFeed = Remotes:WaitForChild("KillFeed") :: RemoteEvent
+local Announce = Remotes:WaitForChild("Announce") :: RemoteEvent
+local WeaponControl = ServerStorage:WaitForChild("WeaponControl") :: BindableEvent
+
+local arena = workspace:WaitForChild("Arena")
+local arenaSpawns = arena:WaitForChild("Spawns"):GetChildren()
+
+Players.RespawnTime = Config.RESPAWN_TIME
+
+local MIN_PLAYERS = if RunService:IsStudio() then Config.STUDIO_MIN_PLAYERS else Config.MIN_PLAYERS
+
+local roundActive = false
+local roundWinner: Player? = nil
+
+------------------------------------------------------------------------
+-- Вспомогательные функции
+------------------------------------------------------------------------
+local function setStatus(text: string)
+	ReplicatedStorage:SetAttribute("Status", text)
+end
+
+local function formatTime(seconds: number): string
+	return string.format("%d:%02d", seconds // 60, seconds % 60)
+end
+
+local function getStat(player: Player, name: string): IntValue?
+	local leaderstats = player:FindFirstChild("leaderstats")
+	return leaderstats and leaderstats:FindFirstChild(name) :: IntValue?
+end
+
+local function addStat(player: Player, name: string, amount: number)
+	local stat = getStat(player, name)
+	if stat then
+		stat.Value += amount
+	end
+end
+
+local function playersInRound(): { Player }
+	local list = {}
+	for _, player in Players:GetPlayers() do
+		if player:GetAttribute("InRound") then
+			table.insert(list, player)
+		end
+	end
+	return list
+end
+
+-- Перемешанный порядок точек появления, чтобы игроки не появлялись в одной точке.
+local spawnIndex = 0
+local function nextSpawn(): BasePart
+	spawnIndex += 1
+	if spawnIndex > #arenaSpawns then
+		spawnIndex = 1
+		for i = #arenaSpawns, 2, -1 do
+			local j = math.random(i)
+			arenaSpawns[i], arenaSpawns[j] = arenaSpawns[j], arenaSpawns[i]
+		end
+	end
+	return arenaSpawns[spawnIndex] :: BasePart
+end
+
+local function sendToArena(player: Player)
+	local character = player.Character
+	if not character then
+		return
+	end
+	local root = character:WaitForChild("HumanoidRootPart", 5)
+	if not root then
+		return
+	end
+	task.wait() -- даём движку закончить стандартное появление
+	local spawnPart = nextSpawn()
+	character:PivotTo(spawnPart.CFrame + Vector3.new(0, 4, 0))
+
+	local shield = Instance.new("ForceField")
+	shield.Parent = character
+	Debris:AddItem(shield, Config.SPAWN_PROTECTION)
+
+	WeaponControl:Fire("give", player)
+end
+
+------------------------------------------------------------------------
+-- Смерти и убийства
+------------------------------------------------------------------------
+local function onDied(victim: Player, humanoid: Humanoid)
+	if not roundActive or not victim:GetAttribute("InRound") then
+		return
+	end
+	local tag = humanoid:FindFirstChild("creator") :: ObjectValue?
+	local killer = tag and tag.Value
+	if killer and killer:IsA("Player") and killer ~= victim and killer.Parent == Players and killer:GetAttribute("InRound") then
+		addStat(killer, "Убийства", 1)
+		addStat(killer, "Монеты", Config.COINS_PER_KILL)
+		KillFeed:FireAllClients(killer.Name, victim.Name)
+
+		local kills = getStat(killer, "Убийства")
+		if kills and kills.Value >= Config.KILLS_TO_WIN and not roundWinner then
+			roundWinner = killer
+		end
+	else
+		KillFeed:FireAllClients(nil, victim.Name)
+	end
+end
+
+local function onCharacterAdded(player: Player, character: Model)
+	local humanoid = character:WaitForChild("Humanoid") :: Humanoid
+	humanoid.Died:Connect(function()
+		onDied(player, humanoid)
+	end)
+	if roundActive and player:GetAttribute("InRound") then
+		sendToArena(player)
+	end
+end
+
+local function onPlayerAdded(player: Player)
+	player:SetAttribute("InRound", false)
+	player.CharacterAdded:Connect(function(character)
+		onCharacterAdded(player, character)
+	end)
+	if player.Character then
+		task.spawn(onCharacterAdded, player, player.Character)
+	end
+end
+
+Players.PlayerAdded:Connect(onPlayerAdded)
+for _, player in Players:GetPlayers() do
+	task.spawn(onPlayerAdded, player)
+end
+
+------------------------------------------------------------------------
+-- Фазы игры
+------------------------------------------------------------------------
+local function waitForPlayers()
+	while #Players:GetPlayers() < MIN_PLAYERS do
+		setStatus(string.format("Ждём игроков: %d/%d", #Players:GetPlayers(), MIN_PLAYERS))
+		task.wait(1)
+	end
+end
+
+local function intermission(): boolean
+	for t = Config.INTERMISSION_TIME, 1, -1 do
+		if #Players:GetPlayers() < MIN_PLAYERS then
+			return false
+		end
+		setStatus("Бой начнётся через " .. t)
+		task.wait(1)
+	end
+	return true
+end
+
+local function startRound()
+	roundActive = true
+	roundWinner = nil
+
+	for _, player in Players:GetPlayers() do
+		local kills = getStat(player, "Убийства")
+		if kills then
+			kills.Value = 0
+		end
+		player:SetAttribute("InRound", true)
+		local character = player.Character
+		local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+		if humanoid and humanoid.Health > 0 then
+			task.spawn(sendToArena, player)
+		end
+		-- Если игрок мёртв, его перенесёт на арену при возрождении (onCharacterAdded).
+	end
+
+	Announce:FireAllClients("В БОЙ!", "Первый, кто наберёт " .. Config.KILLS_TO_WIN .. " убийств, побеждает")
+end
+
+local function runRound()
+	for t = Config.ROUND_TIME, 0, -1 do
+		setStatus("Бой! Осталось " .. formatTime(t))
+		if roundWinner then
+			break
+		end
+		if #playersInRound() < MIN_PLAYERS then
+			break
+		end
+		task.wait(1)
+	end
+end
+
+local function pickWinner(): Player?
+	if roundWinner and roundWinner.Parent == Players then
+		return roundWinner
+	end
+	local best: Player? = nil
+	local bestKills = 0
+	local tie = false
+	for _, player in playersInRound() do
+		local kills = getStat(player, "Убийства")
+		local value = kills and kills.Value or 0
+		if value > bestKills then
+			best, bestKills, tie = player, value, false
+		elseif value == bestKills and value > 0 then
+			tie = true
+		end
+	end
+	if tie then
+		return nil
+	end
+	return best
+end
+
+local function endRound()
+	roundActive = false
+	local winner = pickWinner()
+
+	if winner then
+		addStat(winner, "Победы", 1)
+		addStat(winner, "Монеты", Config.COINS_PER_WIN)
+		Announce:FireAllClients("Победитель: " .. winner.DisplayName, "+" .. Config.COINS_PER_WIN .. " монет")
+		setStatus("Победитель: " .. winner.DisplayName)
+	else
+		Announce:FireAllClients("Ничья!", "Никто не вырвался вперёд")
+		setStatus("Ничья!")
+	end
+
+	for _, player in Players:GetPlayers() do
+		local wasInRound = player:GetAttribute("InRound")
+		player:SetAttribute("InRound", false)
+		WeaponControl:Fire("remove", player)
+		if wasInRound then
+			-- Возвращаем в лобби (там единственная SpawnLocation).
+			task.spawn(function()
+				player:LoadCharacter()
+			end)
+		end
+	end
+
+	task.wait(Config.POST_ROUND_TIME)
+end
+
+------------------------------------------------------------------------
+-- Главный цикл
+------------------------------------------------------------------------
+while true do
+	waitForPlayers()
+	if intermission() then
+		startRound()
+		runRound()
+		endRound()
+	end
+end
+]]></string>
+      </Properties>
+    </Item>
+    <Item class="Script" referent="95">
+      <Properties>
+        <string name="Name">HealPads</string>
+        <string name="Source"><![CDATA[-- HealPads: зелёные площадки на арене восстанавливают здоровье.
+-- После использования площадка гаснет и перезаряжается.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local Config = require(ReplicatedStorage:WaitForChild("Config"))
+
+local arena = workspace:WaitForChild("Arena")
+local padsFolder = arena:WaitForChild("HealPads")
+
+local READY_COLOR = Color3.fromRGB(60, 255, 120)
+local USED_COLOR = Color3.fromRGB(70, 80, 75)
+
+local function setupPad(pad: BasePart)
+	local ready = true
+	pad.Color = READY_COLOR
+	pad.Material = Enum.Material.Neon
+
+	pad.Touched:Connect(function(hit)
+		if not ready then
+			return
+		end
+		local character = hit.Parent
+		local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+		local player = character and Players:GetPlayerFromCharacter(character)
+		if not humanoid or not player or humanoid.Health <= 0 then
+			return
+		end
+		if humanoid.Health >= humanoid.MaxHealth then
+			return
+		end
+
+		ready = false
+		humanoid.Health = math.min(humanoid.MaxHealth, humanoid.Health + Config.HEAL_PAD_AMOUNT)
+		pad.Color = USED_COLOR
+		pad.Material = Enum.Material.SmoothPlastic
+
+		task.delay(Config.HEAL_PAD_COOLDOWN, function()
+			ready = true
+			pad.Color = READY_COLOR
+			pad.Material = Enum.Material.Neon
+		end)
+	end)
+end
+
+for _, pad in padsFolder:GetChildren() do
+	if pad:IsA("BasePart") then
+		setupPad(pad)
+	end
+end
+]]></string>
+      </Properties>
+    </Item>
+  </Item>
+  <Item class="StarterPlayer" referent="96">
+    <Properties>
+      <string name="Name">StarterPlayer</string>
+    </Properties>
+    <Item class="StarterPlayerScripts" referent="97">
+      <Properties>
+        <string name="Name">StarterPlayerScripts</string>
+      </Properties>
+      <Item class="LocalScript" referent="98">
+        <Properties>
+          <string name="Name">ClientUI</string>
+          <string name="Source"><![CDATA[-- ClientUI: интерфейс игрока.
+-- Статус раунда сверху, лента убийств справа, крупные объявления по центру.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local TweenService = game:GetService("TweenService")
+
+local Remotes = ReplicatedStorage:WaitForChild("Remotes")
+local KillFeed = Remotes:WaitForChild("KillFeed") :: RemoteEvent
+local Announce = Remotes:WaitForChild("Announce") :: RemoteEvent
+
+local player = Players.LocalPlayer
+local playerGui = player:WaitForChild("PlayerGui")
+
+local FONT = Enum.Font.GothamBold
+local ACCENT = Color3.fromRGB(255, 90, 60)
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "ArenaUI"
+gui.ResetOnSpawn = false
+gui.IgnoreGuiInset = false
+gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+local function corner(parent: Instance, radius: number)
+	local c = Instance.new("UICorner")
+	c.CornerRadius = UDim.new(0, radius)
+	c.Parent = parent
+end
+
+------------------------------------------------------------------------
+-- Статус сверху
+------------------------------------------------------------------------
+local statusFrame = Instance.new("Frame")
+statusFrame.Name = "Status"
+statusFrame.AnchorPoint = Vector2.new(0.5, 0)
+statusFrame.Position = UDim2.new(0.5, 0, 0, 8)
+statusFrame.Size = UDim2.fromOffset(360, 44)
+statusFrame.BackgroundColor3 = Color3.fromRGB(20, 20, 28)
+statusFrame.BackgroundTransparency = 0.25
+statusFrame.Parent = gui
+corner(statusFrame, 10)
+
+local statusStroke = Instance.new("UIStroke")
+statusStroke.Color = ACCENT
+statusStroke.Thickness = 2
+statusStroke.Parent = statusFrame
+
+local statusLabel = Instance.new("TextLabel")
+statusLabel.BackgroundTransparency = 1
+statusLabel.Size = UDim2.fromScale(1, 1)
+statusLabel.Font = FONT
+statusLabel.TextSize = 22
+statusLabel.TextColor3 = Color3.new(1, 1, 1)
+statusLabel.Text = "Загрузка..."
+statusLabel.Parent = statusFrame
+
+local function updateStatus()
+	local text = ReplicatedStorage:GetAttribute("Status") or ""
+	statusLabel.Text = text
+end
+ReplicatedStorage:GetAttributeChangedSignal("Status"):Connect(updateStatus)
+updateStatus()
+
+------------------------------------------------------------------------
+-- Подсказка снизу (видна только в бою)
+------------------------------------------------------------------------
+local hint = Instance.new("TextLabel")
+hint.Name = "Hint"
+hint.AnchorPoint = Vector2.new(0.5, 1)
+hint.Position = UDim2.new(0.5, 0, 1, -90)
+hint.Size = UDim2.fromOffset(520, 26)
+hint.BackgroundTransparency = 1
+hint.Font = Enum.Font.Gotham
+hint.TextSize = 16
+hint.TextColor3 = Color3.fromRGB(220, 220, 230)
+hint.TextStrokeTransparency = 0.5
+hint.Text = "1 — меч, 2 — бластер, клик — атака. Зелёные площадки лечат."
+hint.Visible = false
+hint.Parent = gui
+
+local function updateHint()
+	hint.Visible = player:GetAttribute("InRound") == true
+end
+player:GetAttributeChangedSignal("InRound"):Connect(updateHint)
+updateHint()
+
+------------------------------------------------------------------------
+-- Лента убийств справа сверху
+------------------------------------------------------------------------
+local feed = Instance.new("Frame")
+feed.Name = "KillFeed"
+feed.AnchorPoint = Vector2.new(1, 0)
+feed.Position = UDim2.new(1, -12, 0, 60)
+feed.Size = UDim2.fromOffset(300, 200)
+feed.BackgroundTransparency = 1
+feed.Parent = gui
+
+local feedLayout = Instance.new("UIListLayout")
+feedLayout.SortOrder = Enum.SortOrder.LayoutOrder
+feedLayout.HorizontalAlignment = Enum.HorizontalAlignment.Right
+feedLayout.Padding = UDim.new(0, 4)
+feedLayout.Parent = feed
+
+local feedOrder = 0
+local MAX_FEED = 5
+
+local function addFeedLine(text: string, highlight: boolean)
+	feedOrder += 1
+	local line = Instance.new("TextLabel")
+	line.LayoutOrder = feedOrder
+	line.AutomaticSize = Enum.AutomaticSize.X
+	line.Size = UDim2.fromOffset(0, 26)
+	line.BackgroundColor3 = if highlight then ACCENT else Color3.fromRGB(20, 20, 28)
+	line.BackgroundTransparency = 0.3
+	line.Font = FONT
+	line.TextSize = 16
+	line.TextColor3 = Color3.new(1, 1, 1)
+	line.Text = "  " .. text .. "  "
+	line.Parent = feed
+	corner(line, 6)
+
+	local lines = {}
+	for _, child in feed:GetChildren() do
+		if child:IsA("TextLabel") then
+			table.insert(lines, child)
+		end
+	end
+	table.sort(lines, function(a, b)
+		return a.LayoutOrder < b.LayoutOrder
+	end)
+	while #lines > MAX_FEED do
+		local oldest = table.remove(lines, 1)
+		if oldest then
+			oldest:Destroy()
+		end
+	end
+
+	task.delay(6, function()
+		if line.Parent then
+			local tween = TweenService:Create(line, TweenInfo.new(0.5), {
+				BackgroundTransparency = 1,
+				TextTransparency = 1,
+			})
+			tween:Play()
+			tween.Completed:Wait()
+			line:Destroy()
+		end
+	end)
+end
+
+KillFeed.OnClientEvent:Connect(function(killerName: string?, victimName: string)
+	local me = player.Name
+	if killerName then
+		addFeedLine(killerName .. "  ⚔  " .. victimName, killerName == me or victimName == me)
+	else
+		addFeedLine(victimName .. " погиб", victimName == me)
+	end
+end)
+
+------------------------------------------------------------------------
+-- Большое объявление по центру
+------------------------------------------------------------------------
+local banner = Instance.new("Frame")
+banner.Name = "Banner"
+banner.AnchorPoint = Vector2.new(0.5, 0.5)
+banner.Position = UDim2.fromScale(0.5, 0.3)
+banner.Size = UDim2.fromOffset(600, 110)
+banner.BackgroundTransparency = 1
+banner.Visible = false
+banner.Parent = gui
+
+local bannerTitle = Instance.new("TextLabel")
+bannerTitle.BackgroundTransparency = 1
+bannerTitle.Size = UDim2.new(1, 0, 0, 64)
+bannerTitle.Font = Enum.Font.GothamBlack
+bannerTitle.TextSize = 54
+bannerTitle.TextColor3 = Color3.new(1, 1, 1)
+bannerTitle.TextStrokeColor3 = ACCENT
+bannerTitle.TextStrokeTransparency = 0
+bannerTitle.Parent = banner
+
+local bannerSub = Instance.new("TextLabel")
+bannerSub.BackgroundTransparency = 1
+bannerSub.Position = UDim2.fromOffset(0, 68)
+bannerSub.Size = UDim2.new(1, 0, 0, 30)
+bannerSub.Font = FONT
+bannerSub.TextSize = 22
+bannerSub.TextColor3 = Color3.fromRGB(230, 230, 240)
+bannerSub.TextStrokeTransparency = 0.4
+bannerSub.Parent = banner
+
+local bannerToken = 0
+Announce.OnClientEvent:Connect(function(title: string, subtitle: string?)
+	bannerToken += 1
+	local myToken = bannerToken
+	bannerTitle.Text = title
+	bannerSub.Text = subtitle or ""
+	banner.Visible = true
+	task.delay(3.5, function()
+		if bannerToken == myToken then
+			banner.Visible = false
+		end
+	end)
+end)
+
+gui.Parent = playerGui
+]]></string>
+        </Properties>
+      </Item>
+      <Item class="LocalScript" referent="99">
+        <Properties>
+          <string name="Name">WeaponClient</string>
+          <string name="Source"><![CDATA[-- WeaponClient: стрельба из бластера на стороне игрока.
+-- Отправляет серверу точку прицела; сервер сам проверяет попадание и наносит урон.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local Config = require(ReplicatedStorage:WaitForChild("Config"))
+local Remotes = ReplicatedStorage:WaitForChild("Remotes")
+local BlasterFire = Remotes:WaitForChild("BlasterFire") :: RemoteEvent
+
+local player = Players.LocalPlayer
+local mouse = player:GetMouse()
+
+local CROSSHAIR = "rbxasset://textures/GunCursor.png"
+
+local hooked = setmetatable({}, { __mode = "k" })
+local lastShot = 0
+
+local function hookTool(tool: Instance)
+	if not tool:IsA("Tool") or hooked[tool] then
+		return
+	end
+	if tool:GetAttribute("Weapon") ~= "Blaster" then
+		return
+	end
+	hooked[tool] = true
+
+	tool.Equipped:Connect(function()
+		mouse.Icon = CROSSHAIR
+	end)
+	tool.Unequipped:Connect(function()
+		mouse.Icon = ""
+	end)
+	tool.Activated:Connect(function()
+		local now = os.clock()
+		if now - lastShot < Config.BLASTER_COOLDOWN then
+			return
+		end
+		lastShot = now
+		BlasterFire:FireServer(mouse.Hit.Position)
+	end)
+end
+
+local function watchContainer(container: Instance)
+	for _, child in container:GetChildren() do
+		hookTool(child)
+	end
+	container.ChildAdded:Connect(hookTool)
+end
+
+local function onCharacterAdded(character: Model)
+	mouse.Icon = ""
+	watchContainer(character)
+	watchContainer(player:WaitForChild("Backpack"))
+end
+
+player.CharacterAdded:Connect(onCharacterAdded)
+if player.Character then
+	onCharacterAdded(player.Character)
+end
+]]></string>
+        </Properties>
+      </Item>
+    </Item>
+  </Item>
+  <Item class="Lighting" referent="100">
+    <Properties>
+      <string name="Name">Lighting</string>
+      <float name="Brightness">2</float>
+      <float name="ClockTime">16.5</float>
+      <Color3 name="OutdoorAmbient">
+        <R>0.54901963</R>
+        <G>0.54901963</G>
+        <B>0.627451</B>
+      </Color3>
+    </Properties>
+  </Item>
+</roblox>
